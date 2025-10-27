@@ -6,7 +6,7 @@
 }
 
 body {
-    background-image: url("/back-blue.png");
+    background-image: url("back-blue.png");
     color: var(--yellow);
     font-family: "Inter", sans-serif;
     align-items: center;
